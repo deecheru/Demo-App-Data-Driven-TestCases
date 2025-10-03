@@ -1,0 +1,39 @@
+[
+    {
+      "menuItem": "Web Application",
+      "column": "To Do",
+      "task": "Implement user authentication",
+      "tags": ["Feature", "High Priority"]
+    },
+    {
+      "menuItem": "Web Application",
+      "column": "To Do",
+      "task": "Fix navigation bug",
+      "tags": ["Bug"]
+    },
+    {
+        "menuItem": "Web Application",
+        "column": "In Progress",
+        "task": "Design system updates",
+        "tags": ["Design"]
+      },
+      {
+        "menuItem": "Mobile Application",
+        "column": "To Do",
+        "task": "Push notification system",
+        "tags": ["Feature"]
+      },
+      {
+        "menuItem": "Mobile Application",
+        "column": "In Progress",
+        "task": "Offline mode",
+        "tags": ["Feature","High Priority"]
+      },
+      {
+        "menuItem": "Mobile Application",
+        "column": "Done",
+        "task": "App icon design",
+        "tags": ["Design"]
+      }
+  ]
+  
